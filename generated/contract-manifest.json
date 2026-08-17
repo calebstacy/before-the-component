@@ -1,0 +1,23 @@
+{
+  "manifestVersion": 1,
+  "base": {
+    "id": "before-the-component:base@0.1.0",
+    "version": "0.1.0",
+    "hash": "sha256:f590d849a1606fe263863eadc01708c957787c638fc5e56fd6055df6510721e4",
+    "authority": "adopted_for_prototype"
+  },
+  "designReference": {
+    "id": "before-the-component:evidence/designmd-netflix-download@2026-08-17",
+    "hash": "sha256:107d8b3ffe020c79c57c685944b763faa3bd808466d1c4e10c4e99ee203c7d05",
+    "authority": "public_observation"
+  },
+  "extensions": {
+    "games": {
+      "id": "before-the-component:extension/games@0.1.0",
+      "version": "0.1.0",
+      "hash": "sha256:0b48231e2b9cfc18eddcd46b417ee26e91840dcbcd07b02dd9b91ab5520c6d57",
+      "authority": "extension_adoption"
+    }
+  },
+  "compiledHash": "sha256:4da2cf6c645dcfcd1aa6f8e6960d0c2ccaeeb36a416ac8a4efa0f53dab927d7e"
+}

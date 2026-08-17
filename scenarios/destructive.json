@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "situation": {
+    "summary": "An account owner is about to remove a Kids profile.",
+    "domain": "account",
+    "surface": "profile-management",
+    "locale": "en-US",
+    "audience": "minor",
+    "goal": "remove",
+    "object": "profile",
+    "state": "destructive",
+    "risk": "high",
+    "mode": "conform"
+  },
+  "enabledExtensions": [],
+  "draft": {
+    "request": "remove-profile",
+    "profileName": "Kids"
+  },
+  "humanDecision": null
+}

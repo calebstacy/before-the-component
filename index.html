@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Before the Component is an independent prototype for routing purpose, content, context, and authority into one governed design-and-language response." />
+    <title>Before the Component — an experience-contract study</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <script type="module" src="./app.mjs"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#decision-lab">Skip to the working prototype</a>
+
+    <header class="site-header" aria-label="Site header">
+      <a class="wordmark" href="#top" aria-label="Before the Component, home">
+        <span class="wordmark-mark" aria-hidden="true"></span>
+        <span>Before the Component</span>
+      </a>
+      <nav aria-label="Page sections">
+        <a href="#framework">Framework</a>
+        <a href="#decision-lab">Try it</a>
+        <a href="#take-it">Use it</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">Independent public study · fictional scenarios</p>
+          <h1 id="hero-title">Before a component is chosen, what has already been decided?</h1>
+          <p class="hero-thesis">
+            Public Hawkins material describes how reusable components are created and maintained. This prototype asks what a layer above that public component lifecycle could look like: how purpose, content, and context determine which system response belongs—and when the system should defer to its community.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#decision-lab">Follow a decision</a>
+            <a class="text-link" href="#sources">See the public basis</a>
+          </div>
+          <p class="honesty-note">Not Netflix guidance. No internal access. The taxonomy and rules below are prototype proposals.</p>
+        </div>
+
+        <div class="opening-questions" aria-label="Questions to carry into the study">
+          <p class="question-count">Three questions to carry with you</p>
+          <ol>
+            <li><span>01</span> What must this moment help someone do?</li>
+            <li><span>02</span> What language belongs to the shared system?</li>
+            <li><span>03</span> What knowledge must remain with a domain or human owner?</li>
+          </ol>
+        </div>
+
+        <div class="hero-rail" aria-hidden="true">
+          <span>Purpose</span><i></i><span>Content</span><i></i><span>Context</span><i></i><span>Authority</span><i></i><strong>Response</strong>
+        </div>
+      </section>
+
+      <section class="frame-section" id="framework" aria-labelledby="framework-title">
+        <div class="section-intro">
+          <p class="eyebrow red">The missing frame</p>
+          <h2 id="framework-title">A design system can tell you how a component works. It cannot decide why this is the right response.</h2>
+          <p>
+            This framework places an experience contract above the component library. It names the job, the content obligations, the relevant context, and who has authority. Only then does it assemble design and language together.
+          </p>
+        </div>
+
+        <figure class="system-map" aria-labelledby="system-map-caption">
+          <div class="map-inputs">
+            <div><span>Purpose</span><p>The job this moment must do</p></div>
+            <div><span>Content</span><p>The meaning that must survive</p></div>
+            <div><span>Context</span><p>Audience, surface, state, risk</p></div>
+            <div><span>Authority</span><p>Who may decide, extend, or stop</p></div>
+          </div>
+          <div class="map-router">
+            <span aria-hidden="true">↓</span>
+            <strong>Experience contract</strong>
+            <code>purpose × content × context × authority</code>
+            <span aria-hidden="true">↓</span>
+          </div>
+          <div class="map-output">
+            <strong>One governed response</strong>
+            <p>Component · copy · behavior · accessibility · reasons · receipt</p>
+          </div>
+          <figcaption id="system-map-caption">The route is part of the artifact, not an explanation added afterward.</figcaption>
+        </figure>
+
+        <div class="ownership-grid">
+          <article>
+            <p class="ownership-number">01</p>
+            <h3>The shared system owns obligations</h3>
+            <p>Required meaning, supported structures, exact constraints, and the minimum accessible behavior.</p>
+          </article>
+          <article>
+            <p class="ownership-number">02</p>
+            <h3>Domains extend without erasing the base</h3>
+            <p>A domain can add a kind or vocabulary inside declared boundaries. It cannot quietly loosen the shared rules.</p>
+          </article>
+          <article>
+            <p class="ownership-number">03</p>
+            <h3>People retain judgment</h3>
+            <p>High-risk or ambiguous decisions stop at a visible review boundary. A human decision is recorded; it does not rewrite the check.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="lab-section" id="decision-lab" aria-labelledby="lab-title">
+        <div class="section-intro lab-intro">
+          <p class="eyebrow red">Working proof</p>
+          <h2 id="lab-title">Give the same system three different situations. Watch what changes—and what refuses to.</h2>
+          <p>The first decision establishes exact law. The next two show the thesis: a human boundary and a domain-owned extension. Every route leaves a verifiable receipt.</p>
+        </div>
+
+        <div class="scenario-tabs" role="tablist" aria-label="Prototype situations">
+          <button type="button" role="tab" id="tab-discovery" aria-controls="panel-discovery" aria-selected="true" data-scenario="discovery">
+            <span>01</span><strong>Help me browse</strong><small>Collection row</small>
+          </button>
+          <button type="button" role="tab" id="tab-destructive" aria-controls="panel-destructive" aria-selected="false" tabindex="-1" data-scenario="destructive">
+            <span>02</span><strong>Protect a decision</strong><small>Destructive confirmation</small>
+          </button>
+          <button type="button" role="tab" id="tab-games" aria-controls="panel-games" aria-selected="false" tabindex="-1" data-scenario="games">
+            <span>03</span><strong>Recover from a break</strong><small>Games extension</small>
+          </button>
+        </div>
+
+        <div class="lab-shell">
+          <aside class="situation-panel" aria-labelledby="situation-heading">
+            <div class="panel-heading">
+              <p class="eyebrow">Situation</p>
+              <h3 id="situation-heading">What the system receives</h3>
+            </div>
+
+            <div id="scenario-description" class="scenario-description"></div>
+
+            <form id="situation-form">
+              <label class="field text-field" id="draft-field-wrap">
+                <span id="draft-label">Draft language</span>
+                <input id="draft-input" name="draft" autocomplete="off" />
+              </label>
+
+              <label class="field">
+                <span>Locale</span>
+                <select id="locale-input" name="locale">
+                  <option value="en-US">English · United States</option>
+                  <option value="ar-SA">Arabic · Saudi Arabia</option>
+                </select>
+              </label>
+
+              <label class="extension-toggle" id="extension-wrap" hidden>
+                <span>
+                  <strong>Games community extension</strong>
+                  <small>Adds one scoped recovery kind without changing the shared core.</small>
+                </span>
+                <input id="extension-input" type="checkbox" role="switch" />
+              </label>
+
+              <details class="context-details">
+                <summary>See the typed context</summary>
+                <dl id="context-list"></dl>
+              </details>
+
+              <button class="button button-dark" type="submit">Evaluate this situation</button>
+            </form>
+          </aside>
+
+          <section class="decision-panel" aria-labelledby="decision-heading">
+            <div class="decision-topline">
+              <div>
+                <p class="eyebrow">System response</p>
+                <h3 id="decision-heading">One component, language, and behavior contract</h3>
+              </div>
+              <div id="status-badge" class="status-badge" aria-live="polite"></div>
+            </div>
+
+            <div class="route-line" id="route-line"></div>
+            <div class="response-stage" id="response-stage" aria-live="polite"></div>
+
+            <div class="decision-actions" id="decision-actions"></div>
+
+            <div class="explanation-grid">
+              <section aria-labelledby="why-heading">
+                <h4 id="why-heading">Why this response</h4>
+                <ol class="finding-list" id="finding-list"></ol>
+              </section>
+              <section aria-labelledby="ownership-heading">
+                <h4 id="ownership-heading">Who decided what</h4>
+                <dl class="authority-list" id="authority-list"></dl>
+              </section>
+            </div>
+
+            <details class="receipt-details">
+              <summary>Inspect the portable receipt</summary>
+              <div class="receipt-toolbar">
+                <span id="receipt-verification"></span>
+                <button type="button" class="small-button" id="copy-json">Copy JSON</button>
+                <button type="button" class="small-button" id="download-json">Download</button>
+              </div>
+              <pre id="receipt-json" tabindex="0"></pre>
+            </details>
+          </section>
+        </div>
+      </section>
+
+      <section class="taxonomy-section" aria-labelledby="taxonomy-title">
+        <div class="section-intro">
+          <p class="eyebrow red">A deliberately small taxonomy</p>
+          <h2 id="taxonomy-title">Kinds describe the job. Components remain candidates until the contract is satisfied.</h2>
+          <p>Three kinds are enough to prove three different ownership shapes: shared law, human review, and a domain extension.</p>
+        </div>
+
+        <div class="taxonomy-table" role="table" aria-label="Prototype experience kinds">
+          <div class="taxonomy-row taxonomy-head" role="row">
+            <span role="columnheader">Kind</span><span role="columnheader">Purpose</span><span role="columnheader">Route requires</span><span role="columnheader">Candidate response</span>
+          </div>
+          <div class="taxonomy-row" role="row">
+            <code role="cell">discovery.collection_row</code><span role="cell">Help people scan a meaningful set</span><span role="cell">Collection goal · available items · low risk</span><span role="cell">Labeled content row</span>
+          </div>
+          <div class="taxonomy-row" role="row">
+            <code role="cell">decision.destructive_confirmation</code><span role="cell">Make an irreversible choice legible</span><span role="cell">Destructive state · named object · risk owner</span><span role="cell">Alert dialog + human gate</span>
+          </div>
+          <div class="taxonomy-row" role="row">
+            <code role="cell">recovery.blocking_interruption</code><span role="cell">Restore progress after a blocking break</span><span role="cell">Known state · valid recovery action · domain authority</span><span role="cell">Status notice + action</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="law-section" aria-labelledby="law-title">
+        <div class="law-copy">
+          <p class="eyebrow">Authority is data</p>
+          <h2 id="law-title">A rule cannot become law because it appeared in a public screenshot—or because an AI said so.</h2>
+          <p>Every finding carries its authority. Public observations can inform. Prototype adoptions can enforce. Domain extensions work only inside their declared scope. Human gates stop the system where judgment still belongs to people.</p>
+        </div>
+        <div class="authority-legend">
+          <div><i class="dot observation"></i><strong>Public observation</strong><span>Evidence only · never changes status</span></div>
+          <div><i class="dot adopted"></i><strong>Adopted for this prototype</strong><span>Exact, executable demo rule</span></div>
+          <div><i class="dot extension"></i><strong>Extension adoption</strong><span>Executable only in its declared domain</span></div>
+          <div><i class="dot human"></i><strong>Human required</strong><span>Visible review boundary</span></div>
+        </div>
+      </section>
+
+      <section class="take-section" id="take-it" aria-labelledby="take-title">
+        <div class="section-intro">
+          <p class="eyebrow red">Pull it and use it</p>
+          <h2 id="take-title">The study is the interface. The contract underneath is the handoff.</h2>
+          <p>Clone it, run the same scenarios offline, alter a rule or extension, and watch the receipt change. No API key, model, package install, or network request is required.</p>
+        </div>
+        <div class="run-card">
+          <pre><code>git clone https://github.com/calebstacy/before-the-component.git
+cd before-the-component
+npm test
+npm start</code></pre>
+          <div>
+            <p><strong>The browser and command line call the same evaluator.</strong></p>
+            <p>An agent can consume that evaluator over the included local protocol server and receive the same response, findings, and hashes.</p>
+            <p><a class="text-link" href="https://github.com/calebstacy/before-the-component">Open the repository</a></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="sources-section" id="sources" aria-labelledby="sources-title">
+        <div class="section-intro compact">
+          <p class="eyebrow red">Public basis</p>
+          <h2 id="sources-title">What is observed, what is proposed</h2>
+          <p>The framework is original. Public sources establish the problem space, not the rules in the prototype.</p>
+        </div>
+        <ol class="source-list">
+          <li>
+            <a href="https://wikichaves.com/design/projects/netflix-design-system">Public Hawkins practitioner case study</a>
+            <span>Used to understand the publicly described component lifecycle.</span>
+          </li>
+          <li>
+            <a href="https://www.designmd.co/d/netflix">DesignMD Netflix reference</a>
+            <span>Third-party, reverse-engineered design observation. Only the downloaded reference frontmatter is recorded.</span>
+          </li>
+          <li>
+            <a href="https://netflix.wd108.myworkdayjobs.com/Netflix/job/USA---Remote/Staff-Systems-Designer--Language_JR41713-1">Staff Systems Designer, Language posting</a>
+            <span>Used as a public statement of the role’s systems-language problem.</span>
+          </li>
+        </ol>
+      </section>
+    </main>
+
+    <footer>
+      <p>Before the Component · an independent concept study by Caleb Stacy</p>
+      <p>Not affiliated with Netflix. Fictional scenarios. Prototype rules, not Netflix policy.</p>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>

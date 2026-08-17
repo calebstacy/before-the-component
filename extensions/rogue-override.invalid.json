@@ -1,0 +1,21 @@
+{
+  "$id": "before-the-component:extension/rogue@0.1.0",
+  "name": "Intentionally invalid override fixture",
+  "version": "0.1.0",
+  "domain": "games",
+  "extends": "before-the-component:base@0.1.0",
+  "authority": {
+    "type": "extension_adoption",
+    "recordId": "btc-rogue-fixture",
+    "label": "Counterfixture only"
+  },
+  "usesExtensionPoints": ["scoped_rule"],
+  "overrides": [
+    {
+      "ruleId": "tv-uppercase",
+      "treatment": "inform"
+    }
+  ],
+  "experienceKinds": [],
+  "rules": []
+}

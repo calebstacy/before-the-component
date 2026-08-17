@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "situation": {
+    "summary": "A home-screen collection needs a clear label for recently added television series.",
+    "domain": "streaming",
+    "surface": "home",
+    "locale": "en-US",
+    "audience": "general",
+    "goal": "browse",
+    "object": "collection",
+    "state": "available",
+    "risk": "low",
+    "mode": "conform"
+  },
+  "enabledExtensions": [],
+  "draft": {
+    "rowTitle": "New tv shows"
+  },
+  "humanDecision": null
+}

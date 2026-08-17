@@ -1,0 +1,83 @@
+{
+  "$id": "before-the-component:extension/games@0.1.0",
+  "name": "Games community extension",
+  "version": "0.1.0",
+  "domain": "games",
+  "extends": "before-the-component:base@0.1.0",
+  "authority": {
+    "type": "extension_adoption",
+    "recordId": "btc-games-extension-2026-08-17",
+    "label": "Scoped fictional Games adoption"
+  },
+  "usesExtensionPoints": ["experience_kind", "scoped_rule", "scoped_terminology"],
+  "experienceKinds": [
+    {
+      "id": "recovery.blocking_interruption",
+      "purpose": "Restore progress after a blocking interruption.",
+      "match": {
+        "domain": "games",
+        "surface": "player",
+        "goal": "recover",
+        "object": "controller",
+        "state": "disconnected",
+        "mode": "conform"
+      },
+      "component": "blocking-recovery-notice"
+    }
+  ],
+  "terminology": {
+    "controllerDisconnectedTitle": "Controller disconnected",
+    "controllerDisconnectedBody": "Reconnect a controller to continue.",
+    "controllerReconnectAction": "Reconnect controller"
+  },
+  "rules": [
+    {
+      "id": "games-state-named",
+      "version": "0.1.0",
+      "family": "scoped_rule",
+      "authority": {
+        "type": "extension_adoption",
+        "recordId": "btc-games-state-2026-08-17",
+        "label": "Games extension rule"
+      },
+      "treatment": "enforce",
+      "predicate": "state_named",
+      "scope": { "domains": ["games"], "experienceKinds": ["recovery.blocking_interruption"] },
+      "params": { "state": "disconnected", "path": "/language/title" },
+      "message": "Name the known interruption state.",
+      "source": { "kind": "authored_extension_rule", "ref": "extensions/games.json" }
+    },
+    {
+      "id": "games-one-recovery-action",
+      "version": "0.1.0",
+      "family": "scoped_rule",
+      "authority": {
+        "type": "extension_adoption",
+        "recordId": "btc-games-action-2026-08-17",
+        "label": "Games extension rule"
+      },
+      "treatment": "enforce",
+      "predicate": "one_recovery_action",
+      "scope": { "domains": ["games"], "experienceKinds": ["recovery.blocking_interruption"] },
+      "params": { "count": 1 },
+      "message": "Offer one clear recovery action.",
+      "source": { "kind": "authored_extension_rule", "ref": "extensions/games.json" }
+    },
+    {
+      "id": "games-live-status",
+      "version": "0.1.0",
+      "family": "scoped_rule",
+      "authority": {
+        "type": "extension_adoption",
+        "recordId": "btc-games-live-2026-08-17",
+        "label": "Games extension accessibility rule"
+      },
+      "treatment": "enforce",
+      "predicate": "live_region",
+      "scope": { "domains": ["games"], "experienceKinds": ["recovery.blocking_interruption"] },
+      "params": { "politeness": "polite" },
+      "message": "Announce the blocking interruption as a polite live status.",
+      "source": { "kind": "authored_extension_rule", "ref": "extensions/games.json" }
+    }
+  ]
+}

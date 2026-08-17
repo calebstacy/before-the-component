@@ -1,0 +1,26 @@
+{
+  "$id": "before-the-component:evidence/designmd-netflix-download@2026-08-17",
+  "authority": "public_observation",
+  "treatment": "inform",
+  "source": {
+    "url": "https://www.designmd.co/d/netflix",
+    "publisher": "DesignMD",
+    "description": "Third-party reverse-engineered design reference",
+    "downloadedFileSha256": "FC1F7E0BB4E95051F895E2F29DC07BA6E58584DDD6463710CA28807AC94537CA"
+  },
+  "observedFrontmatter": {
+    "version": "alpha",
+    "name": "Netflix",
+    "colors": {
+      "primary": "#e50914",
+      "onPrimary": "#ffffff",
+      "background": "#232323",
+      "surface": "#2d2d2d",
+      "border": "#808080",
+      "text": "#ffffff"
+    },
+    "typography": "sans",
+    "motion": "quick"
+  },
+  "boundary": "Recorded as visual evidence only. The generated rationale in the downloaded reference is not adopted as executable policy."
+}
