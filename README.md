@@ -4,7 +4,7 @@
 
 ![Before the Component opening screen](docs/hero.png)
 
-[Open the live study](https://calebstacy.github.io/before-the-component/) · [Inspect the source contract](contracts/base.json)
+[Open the live study](https://calebstacy.com/before-the-component/) · [Inspect the source contract](contracts/base.json)
 
 **Before a component is chosen, what has already been decided?**
 
